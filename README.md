@@ -1,6 +1,6 @@
 # A World Within
 
-[![A hummingbird hovers beside a red flower in A World Within](cover.png)](https://alanjlj2202.github.io/a_world_within/)
+[![A hummingbird hovers beside a red flower in A World Within](https://alanjlj2202.github.io/a_world_within/cover.png)](https://alanjlj2202.github.io/a_world_within/)
 
 **[Play in your browser](https://alanjlj2202.github.io/a_world_within/)** · [Español](#un-mundo-dentro-de-otro) · [Play offline](#play-offline)
 
